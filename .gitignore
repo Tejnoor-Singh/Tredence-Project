@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual Environment
+venv/
+env/
+ENV/
+.env
+
+# Data
+data/
+*.tar.gz
+*.zip
+
+# PyTorch
+*.pt
+*.pth
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+.DS_Store
